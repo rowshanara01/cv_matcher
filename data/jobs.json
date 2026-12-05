@@ -1,0 +1,8 @@
+[
+ {"title":"Full Stack Developer","description":"Build web apps with React, Next.js and TypeScript on the frontend and Node.js, Express with MongoDB on the backend. Design REST API, use Git, write clean maintainable code."},
+ {"title":"Laravel Backend Developer","description":"Develop and maintain backend systems in PHP and Laravel with MySQL. Build REST API, integrate payment gateway, deploy with Docker, use Git."},
+ {"title":"Machine Learning Engineer","description":"Train and deploy machine learning models in Python using pandas, numpy, scikit-learn and PyTorch. Write SQL, serve models with FastAPI, work on NLP and deep learning problems."},
+ {"title":"Frontend Developer","description":"Create responsive interfaces with React, TypeScript, Redux and Tailwind. Write unit testing with Jest, convert Figma designs, strong HTML and CSS."},
+ {"title":"WordPress Developer","description":"Build and customize WordPress themes and plugins with PHP, WooCommerce and MySQL. Elementor, SEO optimisation and site performance."},
+ {"title":"DevOps Engineer","description":"Manage infrastructure on AWS using Docker, Kubernetes and Terraform. Build CI/CD pipelines, administer Linux servers, monitoring and automation."}
+]

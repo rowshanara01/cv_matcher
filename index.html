@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI CV–Job Matcher</title>
+<style>
+ body{font-family:system-ui,sans-serif;max-width:860px;margin:24px auto;padding:0 16px;background:#f7f8fa;color:#1c1f26}
+ h1{margin-bottom:4px} .sub{color:#666;margin-top:0}
+ textarea{width:100%;min-height:170px;padding:10px;border:1px solid #ccd;border-radius:8px;font:inherit;box-sizing:border-box}
+ button,.btn{background:#2f5bea;color:#fff;border:0;padding:10px 18px;border-radius:8px;cursor:pointer;font:inherit}
+ .row{display:flex;gap:10px;align-items:center;margin:10px 0;flex-wrap:wrap}
+ .card{background:#fff;border:1px solid #e3e6ee;border-radius:10px;padding:14px;margin:12px 0}
+ .bar{height:10px;background:#e8ebf3;border-radius:6px;overflow:hidden}.bar>i{display:block;height:100%;background:#2f5bea}
+ .tag{display:inline-block;padding:2px 9px;border-radius:12px;font-size:13px;margin:2px}
+ .ok{background:#e0f5e6;color:#176b2c}.no{background:#fde6e6;color:#a12626}
+ .head{display:flex;justify-content:space-between;font-weight:600;margin-bottom:6px} small{color:#666}
+</style></head><body>
+<h1>AI CV–Job Matcher</h1><p class="sub">CV দাও, দেখো কোন চাকরিতে তোমার সুযোগ বেশি আর কী কী যোগ করা দরকার।</p>
+<textarea id="cv" placeholder="এখানে CV-এর লেখা পেস্ট করো..."></textarea>
+<div class="row">
+  <label class="btn" style="background:#555">PDF আপলোড<input id="pdf" type="file" accept=".pdf" hidden></label>
+  <button id="go">মিলিয়ে দেখো</button><span id="st"></span>
+</div>
+<details><summary>নিজের চাকরির বিজ্ঞাপন দাও (ঐচ্ছিক; প্রতিটা বিজ্ঞাপন নতুন লাইনে "শিরোনাম :: বিবরণ")</summary>
+<textarea id="jobs" placeholder="Backend Developer :: Node.js, Express, PostgreSQL, Docker, REST API..."></textarea></details>
+<div id="out"></div>
+<script>
+const $=id=>document.getElementById(id), esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+$('pdf').onchange=async e=>{const f=e.target.files[0]; if(!f)return; $('st').textContent='PDF পড়া হচ্ছে...';
+  const fd=new FormData(); fd.append('file',f); const r=await fetch('/api/extract-pdf',{method:'POST',body:fd});
+  const j=await r.json(); if(r.ok){$('cv').value=j.text;$('st').textContent='';} else $('st').textContent=j.detail;};
+$('go').onclick=async()=>{
+  const body={cv:$('cv').value};
+  const lines=$('jobs').value.split('\n').map(l=>l.trim()).filter(Boolean);
+  if(lines.length) body.jobs=lines.map(l=>{const [t,...d]=l.split('::');return {title:t.trim(),description:d.join('::').trim()||t}});
+  $('st').textContent='হিসাব হচ্ছে...';
+  const r=await fetch('/api/match',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+  const j=await r.json(); $('st').textContent='';
+  if(!r.ok){$('out').innerHTML='<div class="card">'+esc(JSON.stringify(j.detail))+'</div>';return;}
+  $('out').innerHTML=j.results.map((x,i)=>`<div class="card"><div class="head"><span>${i+1}. ${esc(x.title)}</span><span>${x.score}%</span></div>
+   <div class="bar"><i style="width:${x.score}%"></i></div>
+   <small>Skill মিল ${x.skill_coverage}% · লেখার মিল ${x.text_similarity}%</small><div style="margin-top:8px">
+   ${x.matched.map(s=>`<span class="tag ok">✓ ${esc(s)}</span>`).join('')}${x.missing.map(s=>`<span class="tag no">✗ ${esc(s)}</span>`).join('')}</div>
+   ${x.tips.length?'<ul>'+x.tips.map(t=>`<li><small>${esc(t)}</small></li>`).join('')+'</ul>':''}</div>`).join('');};
+</script></body></html>

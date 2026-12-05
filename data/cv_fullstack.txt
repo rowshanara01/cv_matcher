@@ -1,0 +1,1 @@
+Full Stack Web Developer. Built e-commerce and dashboard apps using React.js, Next.js, TypeScript, Node.js and Express.js with MongoDB and MySQL. Designed REST APIs, integrated Stripe and SSLCommerz payment gateway. Version control with Git and GitHub. Also worked with Laravel and PHP on client projects.

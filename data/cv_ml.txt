@@ -1,0 +1,1 @@
+Data science student. Projects in Python with pandas, numpy and scikit-learn for classification and regression. Trained a CNN with PyTorch for image recognition and a text classifier for NLP. Wrote SQL queries, exposed a model through FastAPI. Used Git.
