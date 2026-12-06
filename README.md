@@ -42,7 +42,7 @@ Python handles the CV parsing and matching logic, and HTML templates provide the
 - Clear result page with suggestions to improve the CV
 - Simple web interface that works on desktop and mobile
 
-## How It Works
+#### How It Works
 
 1. **Extract text** from the uploaded CV (PDF/DOCX) and read the job description.
 2. **Clean the text**: lowercase, remove stop words and special characters.
