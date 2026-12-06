@@ -74,7 +74,7 @@ cv-matcher/
 │   └── scoring.py         #### Match score calculation
 ├── templates/
 │   ├── base.html          #### Shared layout
-│   ├── index.html         # Upload form (CV + job description)
+│   ├── index.html         #### Upload form (CV + job description)
 │   └── result.html        # Match score and skills result
 ├── static/
 │   ├── css/
