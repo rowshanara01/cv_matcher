@@ -205,7 +205,7 @@ gunicorn app:app
 
 Before going live: set `DEBUG=false`, use a strong `SECRET_KEY`, limit upload size and file types, and use HTTPS.
 
-## Privacy Note
+#### Privacy Note
 
 CVs contain personal information. This project should:
 
