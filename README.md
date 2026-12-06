@@ -73,7 +73,7 @@ cv-matcher/
 │   ├── skills.py          #### Skill extraction (skills list)
 │   └── scoring.py         #### Match score calculation
 ├── templates/
-│   ├── base.html          # Shared layout
+│   ├── base.html          #### Shared layout
 │   ├── index.html         # Upload form (CV + job description)
 │   └── result.html        # Match score and skills result
 ├── static/
