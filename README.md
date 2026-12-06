@@ -167,7 +167,7 @@ Settings are read from environment variables in the `.env` file:
 5. Read the result: match score, matched skills, missing skills and suggestions.
 6. Update your CV with the missing skills (where honestly applicable) and try again.
 
-## Screenshots
+#### Screenshots
 
 Add screenshots of your pages here:
 
