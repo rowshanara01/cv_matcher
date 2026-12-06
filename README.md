@@ -213,7 +213,7 @@ CVs contain personal information. This project should:
 - Never share CV data with third parties
 - Clearly tell users how their data is handled
 
-## Troubleshooting
+#### Troubleshooting
 
 | Problem                          | Fix                                                                 |
 |----------------------------------|---------------------------------------------------------------------|
