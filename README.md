@@ -70,7 +70,7 @@ cv-matcher/
 ├── matcher/
 │   ├── parser.py          #### Extract text from PDF/DOCX
 │   ├── preprocess.py      # Text cleaning
-│   ├── skills.py          # Skill extraction (skills list)
+│   ├── skills.py          #### Skill extraction (skills list)
 │   └── scoring.py         # Match score calculation
 ├── templates/
 │   ├── base.html          # Shared layout
