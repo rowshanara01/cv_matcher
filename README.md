@@ -176,7 +176,7 @@ Add screenshots of your pages here:
 ![Result page](static/images/result.png)
 ```
 
-## Testing
+#### Testing
 
 ```bash
 pytest -q
