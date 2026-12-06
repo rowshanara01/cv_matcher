@@ -52,7 +52,7 @@ Python handles the CV parsing and matching logic, and HTML templates provide the
 
 > Adjust these steps to match what your code actually does (for example, if you use spaCy, sentence embeddings, or a different scoring method).
 
-## Tech Stack
+#### Tech Stack
 
 | Layer          | Technology                                        |
 |----------------|---------------------------------------------------|
