@@ -6,7 +6,7 @@
 ![HTML](https://img.shields.io/badge/HTML-27.7%25-E34F26?logo=html5&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-## Table of Contents
+#### Table of Contents
 
 - [About](#about)
 - [Features](#features)
