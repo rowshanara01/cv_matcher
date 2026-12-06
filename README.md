@@ -232,7 +232,7 @@ CVs contain personal information. This project should:
 - [ ] User accounts and saved match history
 - [ ] CI with GitHub Actions
 
-## Contributing
+#### Contributing
 
 Contributions are welcome.
 
