@@ -69,7 +69,7 @@ cv-matcher/
 ├── app.py                 #### Main application entry point
 ├── matcher/
 │   ├── parser.py          #### Extract text from PDF/DOCX
-│   ├── preprocess.py      # Text cleaning
+│   ├── preprocess.py      #### Text cleaning
 │   ├── skills.py          #### Skill extraction (skills list)
 │   └── scoring.py         # Match score calculation
 ├── templates/
