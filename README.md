@@ -75,7 +75,7 @@ cv-matcher/
 ├── templates/
 │   ├── base.html          #### Shared layout
 │   ├── index.html         #### Upload form (CV + job description)
-│   └── result.html        # Match score and skills result
+│   └── result.html        #### Match score and skills result
 ├── static/
 │   ├── css/
 │   └── images/
