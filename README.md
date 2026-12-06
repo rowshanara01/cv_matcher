@@ -244,7 +244,7 @@ Contributions are welcome.
 
 #### Contributors
 
-- ****[rowshanara01](https://github.com/rowshanara01)** – Rowshanara Akhter
+- ****[rowshanara01](https://github.com/rowshanara01)**** – Rowshanara Akhter
 
 #### License
 
