@@ -26,7 +26,7 @@
 - [Contributors](#contributors)
 - [License](#license)
 
-## About
+#### About
 
 **CV Matcher** helps job seekers and recruiters compare a CV (resume) against a job description. It gives a match score, highlights the skills a candidate already has, and points out the skills that are missing, so a job seeker can improve their CV and a recruiter can shortlist faster.
 
