@@ -68,7 +68,7 @@ Python handles the CV parsing and matching logic, and HTML templates provide the
 cv-matcher/
 ├── app.py                 #### Main application entry point
 ├── matcher/
-│   ├── parser.py          # Extract text from PDF/DOCX
+│   ├── parser.py          #### Extract text from PDF/DOCX
 │   ├── preprocess.py      # Text cleaning
 │   ├── skills.py          # Skill extraction (skills list)
 │   └── scoring.py         # Match score calculation
