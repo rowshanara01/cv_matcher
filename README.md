@@ -88,7 +88,7 @@ cv-matcher/
 
 #### Getting Started
 
-##### Prerequisites
+#### Prerequisites
 
 - [Python](https://www.python.org/downloads/) 3.10 or later
 - [pip](https://pip.pypa.io/)
@@ -158,7 +158,7 @@ Settings are read from environment variables in the `.env` file:
 
 > Never commit your real `.env` file. Keep it in `.gitignore`.
 
-## Usage
+#### Usage
 
 1. Open the home page.
 2. Upload your CV (PDF or DOCX).
