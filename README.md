@@ -47,7 +47,7 @@ Python handles the CV parsing and matching logic, and HTML templates provide the
 1. ****Extract text** from the uploaded CV (PDF/DOCX) and read the job description.
 2. ****Clean the text**: lowercase, remove stop words and special characters.
 3. ****Extract skills and keywords** (using a skills list and/or NLP).
-4. **Compute similarity** between the CV and the job description, for example with TF-IDF and cosine similarity.
+4. ****Compute similarity** between the CV and the job description, for example with TF-IDF and cosine similarity.
 5. **Show results**: overall match score, matched skills, missing skills.
 
 > Adjust these steps to match what your code actually does (for example, if you use spaCy, sentence embeddings, or a different scoring method).
