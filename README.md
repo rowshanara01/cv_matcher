@@ -62,7 +62,7 @@ Python handles the CV parsing and matching logic, and HTML templates provide the
 | Matching       | scikit-learn (TF-IDF, cosine similarity), optional spaCy |
 | Testing        | pytest                                            |
 
-## Project Structure
+#### Project Structure
 
 ```
 cv-matcher/
