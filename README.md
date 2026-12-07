@@ -145,7 +145,7 @@ cv-matcher/
 
 7. Open `http://localhost:5000` (Flask) or `http://localhost:8000` (Django) in your browser.
 
-#### Configuration
+#### Configuration ####
 
 Settings are read from environment variables in the `.env` file:
 
