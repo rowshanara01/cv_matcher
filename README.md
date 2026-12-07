@@ -111,7 +111,7 @@ cv-matcher/
    #### Linux / macOS ####
    source venv/bin/activate
 
-   #### Windows
+   #### Windows ####
    venv\Scripts\activate
    ```
 
