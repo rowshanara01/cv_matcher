@@ -88,7 +88,7 @@ cv-matcher/
 
 #### Getting Started ####
 
-#### Prerequisites
+#### Prerequisites ####
 
 - [Python](https://www.python.org/downloads/) 3.10 or later
 - [pip](https://pip.pypa.io/)
