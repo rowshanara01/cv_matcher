@@ -32,7 +32,7 @@
 
 Python handles the CV parsing and matching logic, and HTML templates provide the web interface.
 
-#### Features
+#### Features ####
 
 - Upload a CV in ****PDF** or **DOCX** format
 - Paste or upload a ****job description**
