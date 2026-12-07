@@ -223,7 +223,7 @@ CVs contain personal information. This project should:
 | Upload fails                     | Check file type (PDF/DOCX) and the `MAX_CONTENT_MB` limit           |
 | Low score for a good match       | Expand the skills list or improve text preprocessing                |
 
-#### Roadmap
+#### Roadmap ####
 
 - [ ] Support multiple CVs at once and rank candidates (recruiter mode)
 - [ ] Use sentence embeddings for smarter semantic matching
