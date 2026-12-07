@@ -189,7 +189,7 @@ Suggested tests:
 - Unrelated CV and job description gives a low score
 - Invalid or oversized file is rejected with a clear message
 
-#### Deployment
+#### Deployment ####
 
 The app can be deployed on:
 
