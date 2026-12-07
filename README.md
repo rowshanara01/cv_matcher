@@ -108,7 +108,7 @@ cv-matcher/
    ```bash
    python -m venv venv
 
-   #### Linux / macOS
+   #### Linux / macOS ####
    source venv/bin/activate
 
    #### Windows
