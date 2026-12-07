@@ -136,7 +136,7 @@ cv-matcher/
 6. Run the app:
 
    ```bash
-   #### Flask
+   #### Flask ####
    python app.py
 
    #### Django ####
