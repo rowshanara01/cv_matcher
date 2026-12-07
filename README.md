@@ -158,7 +158,7 @@ Settings are read from environment variables in the `.env` file:
 
 > Never commit your real `.env` file. Keep it in `.gitignore`.
 
-#### Usage
+#### Usage ####
 
 1. Open the home page.
 2. Upload your CV (PDF or DOCX).
