@@ -34,7 +34,7 @@ Python handles the CV parsing and matching logic, and HTML templates provide the
 
 #### Features ####
 
-- Upload a CV in ****PDF** or **DOCX** format
+- Upload a CV in ****PDF** or **DOCX ***** format
 - Paste or upload a ****job description**
 - ****Match score** (percentage) between the CV and the job
 - ****Matched skills** and **missing skills** lists
